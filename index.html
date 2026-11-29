@@ -1257,6 +1257,14 @@ div.hero-engine,div.finale-engine{aspect-ratio:1}
 canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
 .finale canvas.sky3d{z-index:1}
 @media (prefers-reduced-motion:reduce){canvas.sky3d{display:none}}
+.mm-lead{margin:-10px 0 22px;color:var(--ink-3);font-size:16px}
+.mm-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mm-card.p{border-top-color:var(--sky)}.mm-card.r{border-top-color:var(--accent)}
+.mm-head b{display:block;font-size:clamp(24px,2.4vw,32px);font-weight:700;letter-spacing:-.02em}
+.mm-head span{display:block;margin-top:6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}
+.mm-card li b{color:var(--ink)}
+.mm-srclead{margin:6px 0 10px;font-size:13px;color:var(--ink-3)}
+@media (max-width:860px){.mm-grid{grid-template-columns:1fr}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script>document.write('<link rel="stylesheet" href="e3d.css?v=' + Date.now() + '">');</script>
@@ -1275,12 +1283,11 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
       <button class="tab" role="tab" data-tab="zeitreise" aria-selected="false"><span class="num">01</span>Zeitreise</button>
       <button class="tab" role="tab" data-tab="reiter2" aria-selected="false"><span class="num">02</span>Unternehmen</button>
       <button class="tab" role="tab" data-tab="reiter3" aria-selected="false"><span class="num">03</span>Strategie</button>
-      <button class="tab" role="tab" data-tab="reiter4" aria-selected="false"><span class="num">04</span>Innovation</button>
-      <button class="tab" role="tab" data-tab="reiter5" aria-selected="false"><span class="num">05</span>Zukunft</button>
-      <button class="tab" role="tab" data-tab="reiter6" aria-selected="false"><span class="num">06</span>Kennzahlen</button>
-      <button class="tab" role="tab" data-tab="fazit" aria-selected="false"><span class="num">07</span>Fazit</button>
-      <button class="tab" role="tab" data-tab="abschluss" aria-selected="false"><span class="num">08</span>Abschluss</button>
-      <button class="tab" role="tab" data-tab="quellen" aria-selected="false"><span class="num">09</span>Quellen</button>
+      <button class="tab" role="tab" data-tab="reiter4" aria-selected="false"><span class="num">04</span>Marketing-Mix</button>
+      <button class="tab" role="tab" data-tab="reiter6" aria-selected="false"><span class="num">05</span>Kennzahlen</button>
+      <button class="tab" role="tab" data-tab="fazit" aria-selected="false"><span class="num">06</span>Fazit</button>
+      <button class="tab" role="tab" data-tab="abschluss" aria-selected="false"><span class="num">07</span>Abschluss</button>
+      <button class="tab" role="tab" data-tab="quellen" aria-selected="false"><span class="num">08</span>Quellen</button>
     </nav>
   </div>
 </header>
@@ -1391,7 +1398,7 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
               <div><b>Eigenständig seit 2024</b><p>Börsennotiert (NYSE: GE), Hauptsitz in Evendale, Ohio</p></div>
             </article>
           </div>
-          <div class="dwg-block" aria-hidden="true"><span>Zeichnung<b>GE-AE-2026-01</b></span><span>Maßstab<b>1 : 20</b></span><span>Rev.<b>C</b></span><span>Baugruppe<b>Turbofan · Fan</b></span><span>Werkstoff<b>Ti-6Al-4V</b></span><span>Blatt<b>1 / 9</b></span></div>
+          <div class="dwg-block" aria-hidden="true"><span>Zeichnung<b>GE-AE-2026-01</b></span><span>Maßstab<b>1 : 20</b></span><span>Rev.<b>C</b></span><span>Baugruppe<b>Turbofan · Fan</b></span><span>Werkstoff<b>Ti-6Al-4V</b></span><span>Blatt<b>1 / 8</b></span></div>
         </div>
 
         <!-- rechts: Turbine im Leerlauf, startet beim Klick -->
@@ -1610,7 +1617,7 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
             </ul>
           </div>
         </div>
-        <p class="fin-src anim d5">Hochgestellte Zahlen verweisen auf das Quellenverzeichnis im Reiter 09 (anklickbar).</p>
+        <p class="fin-src anim d5">Hochgestellte Zahlen verweisen auf das Quellenverzeichnis im Reiter 08 (anklickbar).</p>
       </div>
 
       <!-- Modell 2: BCG -->
@@ -1657,12 +1664,76 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
             </div>
           </div>
         </div>
-        <p class="fin-src anim d5">Modell nach Henderson (1970); Einordnung nach Meffert et al. (2024). Hochgestellte Zahlen verweisen auf Reiter 09.</p>
+        <p class="fin-src anim d5">Modell nach Henderson (1970); Einordnung nach Meffert et al. (2024). Hochgestellte Zahlen verweisen auf Reiter 08.</p>
       </div>
     </div>
   </section>
-  <section class="panel" id="panel-reiter4"><div class="placeholder"><div><h2>Innovation</h2><p>Inhalt folgt.</p></div></div></section>
-  <section class="panel" id="panel-reiter5"><div class="placeholder"><div><h2>Zukunft</h2><p>Inhalt folgt.</p></div></div></section>
+  <section class="panel" id="panel-reiter4">
+    <div class="company">
+      <div class="co-head">
+        <span class="eyebrow">GE Aerospace / Marketing-Mix nach McCarthy</span>
+        <h2>Marketing-<em>Mix</em></h2>
+        <div class="co-chips" data-subnav>
+          <button class="chip on" data-sub="mm1">Folie 1 · Product &amp; Price</button>
+          <button class="chip" data-sub="mm2">Folie 2 · Place &amp; Promotion</button>
+        </div>
+      </div>
+
+      <!-- Folie 1: Product & Price -->
+      <div class="co-sub show" id="sub-mm1">
+        <h3 class="fin-title anim">Technologie und langfristiger Kundennutzen</h3>
+        <p class="mm-lead anim d1">B2B-Investitionsgüter: 75 % des Umsatzes im Segment Commercial Engines &amp; Services (2025) entfallen auf Service.<sup class="cite mm" data-c="1">1</sup></p>
+        <div class="mm-grid">
+          <div class="sw-card mm-card p anim d1">
+            <div class="mm-head"><b>Product</b><span>Produktpolitik</span></div>
+            <ul>
+              <li><b>Produktkern / Grundnutzen:</b> Triebwerke für den Flugzeugantrieb.<sup class="cite mm" data-c="1">1</sup></li>
+              <li><b>Zusatznutzen durch Service:</b> Wartung, Reparatur, Überholung und Ersatzteile.<sup class="cite mm" data-c="1">1</sup></li>
+              <li><b>Programmbreite und -tiefe:</b> Zivil- und Militärtriebwerke; Modelle z. B. GEnx, GE9X, LEAP (CFM).<sup class="cite mm" data-c="1">1</sup></li>
+              <li><b>Produktinnovation (F&amp;E):</b> CFM RISE (GE/Safran): Technologieprogramm für Open Fan und Hybridantriebe.<sup class="cite mm" data-c="2">2</sup></li>
+            </ul>
+          </div>
+          <div class="sw-card mm-card r anim d2">
+            <div class="mm-head"><b>Price</b><span>Preis- und Konditionenpolitik</span></div>
+            <ul>
+              <li><b>Konditionenpolitik:</b> Langzeitserviceverträge (10–25 Jahre), Vergütung meist nutzungsabhängig.<sup class="cite mm" data-c="1">1</sup></li>
+              <li><b>Vertragsmodelle:</b> Überholung nach Aufwand oder zum Festpreis (TrueChoice).<sup class="cite mm" data-c="1">1</sup><sup class="cite mm" data-c="3">3</sup></li>
+              <li><b>Preisdifferenzierung nach Menge:</b> Mengenrabatte in bestimmten Ersatzteilverträgen.<sup class="cite mm" data-c="1">1</sup></li>
+              <li><b>Verknüpfung von Kauf und Service:</b> Teilweise Finanzierungsnachlässe beim Kauf mit Langzeitservice.<sup class="cite mm" data-c="1">1</sup></li>
+            </ul>
+          </div>
+        </div>
+        <p class="fin-src anim d3">Theorie: VL 5, S. 5–7, 14, 17, 26 (Product); VL 6, S. 5, 26 (Price). Hochgestellte Zahlen verweisen auf Reiter 08 (anklickbar).</p>
+      </div>
+
+      <!-- Folie 2: Place & Promotion -->
+      <div class="co-sub" id="sub-mm2" hidden>
+        <h3 class="fin-title anim">Direkte Kundenbeziehungen und Vertrauen</h3>
+        <p class="mm-lead anim d1">Vertrieb und Kommunikation richten sich an Unternehmen und staatliche Auftraggeber.</p>
+        <div class="mm-grid">
+          <div class="sw-card mm-card p anim d1">
+            <div class="mm-head"><b>Place</b><span>Distributionspolitik</span></div>
+            <ul>
+              <li><b>Direkter B2B-/B2G-Vertrieb:</b> Fluggesellschaften, Flugzeughersteller und staatliche Auftraggeber.<sup class="cite mm" data-c="1">1</sup></li>
+              <li><b>Herstellerkanal:</b> GEnx für Boeing 787; CFM LEAP-1A für Airbus A320neo-Familie.<sup class="cite mm" data-c="5">5</sup></li>
+              <li><b>Service-Vertriebsnetz:</b> Eigene und Partner-Werkstätten weltweit, z. B. USA, Brasilien und Malaysia.<sup class="cite mm" data-c="3">3</sup></li>
+              <li><b>Indirekter Servicekanal:</b> Ersatzteilverkauf und Lizenzierung von Wartungstechnologie an Drittanbieter.<sup class="cite mm" data-c="1">1</sup></li>
+            </ul>
+          </div>
+          <div class="sw-card mm-card r anim d2">
+            <div class="mm-head"><b>Promotion</b><span>Kommunikationspolitik</span></div>
+            <ul>
+              <li><b>Persönliche Kundenansprache:</b> Gemeinsame Planung kundenspezifischer Überholungen (TrueChoice).<sup class="cite mm" data-c="3">3</sup></li>
+              <li><b>Fachmessen:</b> Farnborough Airshow 2026 mit Triebwerksmodellen und interaktiven Technikexponaten.<sup class="cite mm" data-c="4">4</sup></li>
+              <li><b>Öffentlichkeitsarbeit:</b> Pressekonferenzen; Meldungen zu Aufträgen, Zulassungen und Tests.<sup class="cite mm" data-c="4">4</sup><sup class="cite mm" data-c="5">5</sup></li>
+              <li><b>Kommunikationsbotschaft:</b> Effizienz, Langlebigkeit und technische Innovation als Kundennutzen.<sup class="cite mm" data-c="4">4</sup><sup class="cite mm" data-c="5">5</sup></li>
+            </ul>
+          </div>
+        </div>
+        <p class="fin-src anim d3">Theorie: VL 5, S. 2 (Absatzwege, Vertrieb, Logistik / Werbung, Verkaufsförderung, Öffentlichkeitsarbeit). Hochgestellte Zahlen verweisen auf Reiter 08 (anklickbar).</p>
+      </div>
+    </div>
+  </section>
   <!-- ================= REITER 6: KENNZAHLEN ================= -->
   <section class="panel" id="panel-reiter6">
     <div class="company">
@@ -1922,8 +1993,9 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
         <a class="chip" href="#q-zeitreise">01 Zeitreise</a>
         <a class="chip" href="#q-unternehmen">02 Unternehmen</a>
         <a class="chip" href="#q-strategie">03 Strategie</a>
-        <a class="chip" href="#q-kennzahlen">06 Kennzahlen</a>
-        <a class="chip" href="#q-fazit">07 Fazit</a>
+        <a class="chip" href="#q-marketing">04 Marketing-Mix</a>
+        <a class="chip" href="#q-kennzahlen">05 Kennzahlen</a>
+        <a class="chip" href="#q-fazit">06 Fazit</a>
       </div>
 
       <!-- Allgemein -->
@@ -2159,9 +2231,39 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
         </ul>
       </div>
 
+      <!-- 04 Marketing-Mix -->
+      <div class="src-group" id="q-marketing">
+        <div class="src-group-head"><span class="g-num">04</span><h3>Marketing-Mix</h3></div>
+        <h4>Quellen und theoretische Grundlagen [1]–[5]</h4>
+        <p class="mm-srclead">Primärquellen mit direktem Bezug zu den Aussagen auf den beiden Marketing-Mix-Folien</p>
+        <div class="src-list">
+          <div class="src-row" id="src-mm-1"><span class="src-num">1</span>
+            <div class="src-info"><b>GE Aerospace: Annual Report 2025 (Form 10-K)</b><span>S. 4–5: Triebwerke, Kunden, 75 % Serviceanteil im CES-Segment, Ersatzteile und MRO-Lizenzen. S. 40–41: Nachlässe, Mengenrabatte, Vertragslaufzeiten und Vergütung.</span>
+            <a href="https://www.geaerospace.com/sites/default/files/geaerospace_10k_01292026.pdf" target="_blank" rel="noopener">https://www.geaerospace.com/sites/default/files/geaerospace_10k_01292026.pdf</a></div></div>
+          <div class="src-row" id="src-mm-2"><span class="src-num">2</span>
+            <div class="src-info"><b>GE Aerospace: CFM RISE Program (o. J.)</b><span>Technologieentwicklung mit Safran: Open Fan und hybridelektrische Systeme; kein fertiges Produkt.</span>
+            <a href="https://www.geaerospace.com/cfm-rise-program" target="_blank" rel="noopener">https://www.geaerospace.com/cfm-rise-program</a></div></div>
+          <div class="src-row" id="src-mm-3"><span class="src-num">3</span>
+            <div class="src-info"><b>GE Aerospace: TrueChoice Overhaul (o. J.)</b><span>Aufwands- und Festpreismodelle, kundenindividuelle Überholung, weltweites Servicenetz.</span>
+            <a href="https://www.geaerospace.com/commercial/services/true-choice/overhaul" target="_blank" rel="noopener">https://www.geaerospace.com/commercial/services/true-choice/overhaul</a></div></div>
+          <div class="src-row" id="src-mm-4"><span class="src-num">4</span>
+            <div class="src-info"><b>GE Aerospace: Future of Flight at Farnborough Airshow (16.07.2026)</b><span>Messeprogramm, interaktive Exponate, Pressebriefing und Kommunikation von Effizienz und Langlebigkeit.</span>
+            <a href="https://www.geaerospace.com/news/press-releases/ge-aerospace-spotlight-future-flight-farnborough-international-airshow-2026" target="_blank" rel="noopener">https://www.geaerospace.com/news/press-releases/ge-aerospace-spotlight-future-flight-farnborough-international-airshow-2026</a></div></div>
+          <div class="src-row" id="src-mm-5"><span class="src-num">5</span>
+            <div class="src-info"><b>GE Aerospace: Wraps Historic Farnborough Airshow (24.07.2026)</b><span>GEnx / Boeing 787, LEAP-1A / Airbus A320neo, Aufträge, Zulassungen und Technologietests.</span>
+            <a href="https://www.geaerospace.com/news/press-releases/ge-aerospace-wraps-historic-farnborough-airshow" target="_blank" rel="noopener">https://www.geaerospace.com/news/press-releases/ge-aerospace-wraps-historic-farnborough-airshow</a></div></div>
+        </div>
+        <h4>Theorie / Prof. Dr. Dominik Orbach, TH Köln</h4>
+        <ul class="text-src">
+          <li>VL 5 – Marketing: Produktpolitik (05.11.2026), S. 2, 5–7, 14, 17, 26.</li>
+          <li>VL 6 – Marketing: Preispolitik (12.11.2026), S. 5, 26.</li>
+        </ul>
+        <p class="mm-srclead">Onlinequellen abgerufen am 29.11.2026 · Titel [1]–[5] anklickbar · Zuordnung zu den 4P: eigene Analyse</p>
+      </div>
+
       <!-- 06 Kennzahlen -->
       <div class="src-group" id="q-kennzahlen">
-        <div class="src-group-head"><span class="g-num">06</span><h3>Kennzahlen</h3></div>
+        <div class="src-group-head"><span class="g-num">05</span><h3>Kennzahlen</h3></div>
         <h4>Finanzanalyse 2023–2025</h4>
         <div class="src-list">
           <div class="src-row">
@@ -2188,7 +2290,7 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
 
       <!-- 07 Fazit -->
       <div class="src-group" id="q-fazit">
-        <div class="src-group-head"><span class="g-num">07</span><h3>Fazit</h3></div>
+        <div class="src-group-head"><span class="g-num">06</span><h3>Fazit</h3></div>
         <h4>Einordnung</h4>
         <div class="src-list">
           <div class="src-row">
@@ -2612,7 +2714,7 @@ document.querySelectorAll('.cite').forEach(c=>{
   c.title = 'Quelle ['+c.dataset.c+'] anzeigen';
   c.onclick = ()=>{
     showTab('quellen');
-    const row = document.getElementById('src-strat-'+c.dataset.c);
+    const row = document.getElementById((c.classList.contains('mm')?'src-mm-':'src-strat-')+c.dataset.c);
     if(!row) return;
     setTimeout(()=>{
       row.scrollIntoView({block:'center', behavior:'smooth'});
@@ -2879,7 +2981,7 @@ window.addEventListener('resize',()=>{ if(cur>=0) railFill.style.width = stopEls
    WEITER-KNÖPFE: führen zum nächsten Unterthema bzw. Reiter
    ===================================================== */
 (function(){
-  const ORDER = ["zeitreise","reiter2","reiter3","reiter4","reiter5","reiter6","fazit","abschluss","quellen"];
+  const ORDER = ["zeitreise","reiter2","reiter3","reiter4","reiter6","fazit","abschluss","quellen"];
   const ARROW = '<span class="na"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>';
   const isEmpty = n => !!document.querySelector('#panel-'+n+' .placeholder');   // Platzhalter überspringen
   const label = n => { const t = document.querySelector(`.tab[data-tab="${n}"]`); if(!t) return n;
