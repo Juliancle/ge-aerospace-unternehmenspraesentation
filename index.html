@@ -1273,6 +1273,9 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
 .text-src li{transition:background .3s,box-shadow .3s;border-radius:6px}
 .text-src li.flash{background:var(--accent-soft);box-shadow:0 0 0 3px var(--accent-soft)}
 .deliveries.three{grid-template-columns:1.4fr 1fr 1fr}
+.fin-src .zr-src{display:inline-flex;align-items:center;gap:5px;margin:4px 4px 0 2px;padding:3px 9px;border-radius:999px;border:1px solid var(--line-2);background:var(--line);color:var(--ink-2);font:inherit;font-size:11px;font-weight:600;cursor:pointer;transition:all .15s}
+.fin-src .zr-src span{font-size:10px;opacity:.7}
+.fin-src .zr-src:hover{background:var(--accent);border-color:var(--accent);color:#fff}
 .why .ceo-quote{margin-top:0}
 .fin-charts{display:flex;flex-direction:column;gap:14px}
 .fin-charts .vbars{height:220px}
@@ -1799,7 +1802,6 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
             <div class="stock-row"><span>2024</span><b>$165,15</b></div>
             <div class="stock-row"><span>2025</span><b>$306,73</b></div>
             <div class="stock-up">+206,1 %</div>
-            <div class="yc-staff">2023 → 2025 (eigene Berechnung)<br>Rückwirkend bereinigte Dezember-Schlusskurse · Digrin</div>
           </div>
         </div>
       </div>
@@ -1829,7 +1831,7 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
             <div class="ceo-quote anim d5">Steigende Verteidigungsausgaben können zusätzlich die Nachfrage nach Militärtriebwerken stützen.</div>
           </div>
         </div>
-        <p class="fin-src anim d5">Quelle: GE Aerospace Form 10-K 2025, S. 8–10, 20, 36; Full Year 2025 Results (2026)</p>
+        <p class="fin-src anim d5">Quelle: <button type="button" class="zr-src" data-ids="src-kpi-1" title="Zur Quelle springen">GE Aerospace Form 10-K 2025, S. 8–10, 20, 36<span>↗</span></button> <button type="button" class="zr-src" data-ids="src-kpi-4" title="Zur Quelle springen">Full Year 2025 Results (2026)<span>↗</span></button></p>
       </div>
 
       <!-- 03 Ergebnis -->
@@ -2302,32 +2304,32 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
         <div class="src-group-head"><span class="g-num">05</span><h3>Kennzahlen</h3></div>
         <h4>Finanzanalyse 2023–2025</h4>
         <div class="src-list">
-          <div class="src-row">
+          <div class="src-row" id="src-kpi-1">
             <div class="src-thumb icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
             <div class="src-info"><b>GE Aerospace (2026): Annual Report 2025 / Form 10-K</b><span>S. 5, 8–10, 20, 36, 66: Mitarbeitende, Umsatz, Jahresüberschuss, operatives Ergebnis, Auslieferungen, Wachstumstreiber und Beteiligungserträge.</span>
             <a href="https://www.geaerospace.com/sites/default/files/geaerospace_10k_01292026.pdf" target="_blank" rel="noopener">https://www.geaerospace.com/sites/default/files/geaerospace_10k_01292026.pdf</a></div>
           </div>
-          <div class="src-row">
+          <div class="src-row" id="src-kpi-2">
             <div class="src-thumb icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
             <div class="src-info"><b>GE (2025): Annual Report 2024 / Form 10-K</b><span>S. 11–12: Gewinnentwicklung und Sonderposten; Note 2, S. 48–49: aufgegebene Geschäftsbereiche.</span>
             <a href="https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm</a></div>
           </div>
-          <div class="src-row">
+          <div class="src-row" id="src-kpi-3">
             <div class="src-thumb icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
             <div class="src-info"><b>GE Aerospace (2025): Full Year 2024 Results</b><span>Bereinigtes operatives Ergebnis 2023 und 2024.</span>
             <a href="https://www.sec.gov/Archives/edgar/data/40545/000004054525000009/ge4q2024earningsrelease.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/40545/000004054525000009/ge4q2024earningsrelease.htm</a></div>
           </div>
-          <div class="src-row">
+          <div class="src-row" id="src-kpi-4">
             <div class="src-thumb icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
             <div class="src-info"><b>GE Aerospace (2026): Full Year 2025 Results</b><span>Bereinigtes operatives Ergebnis 2025, Auslieferungen und Wachstumstreiber.</span>
             <a href="https://www.sec.gov/Archives/edgar/data/40545/000004054526000005/ge4q2025earningsrelease.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/40545/000004054526000005/ge4q2025earningsrelease.htm</a></div>
           </div>
-          <div class="src-row">
+          <div class="src-row" id="src-kpi-5">
             <div class="src-thumb icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
             <div class="src-info"><b>GE Aerospace: Sustainability Report 2024</b><span>Supplementary Materials &amp; Sustainability Databook, S. 4: 52.000 Mitarbeitende ausdrücklich für 2023 (Stichtag nicht ausdrücklich genannt).</span>
             <a href="https://www.geaerospace.com/sites/default/files/2024-supplementary-materials-sustainability-databook.pdf#page=4" target="_blank" rel="noopener">https://www.geaerospace.com/sites/default/files/2024-supplementary-materials-sustainability-databook.pdf#page=4</a></div>
           </div>
-          <div class="src-row">
+          <div class="src-row" id="src-kpi-6">
             <div class="src-thumb icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
             <div class="src-info"><b>Digrin – GE historical prices</b><span>Bereinigte Jahresschlusskurse 2023–2025; Spalte Adjusted price, Dezember 2023–2025; geprüft am 29.11.2026.</span>
             <a href="https://www.digrin.com/stocks/detail/GE/price" target="_blank" rel="noopener">https://www.digrin.com/stocks/detail/GE/price</a></div>
