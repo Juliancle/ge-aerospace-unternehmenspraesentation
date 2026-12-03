@@ -1267,6 +1267,9 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
 @media (max-width:860px){.mm-grid{grid-template-columns:1fr}}
 .text-src .src-link{display:block;margin-top:3px;font-size:13px;color:var(--accent);word-break:break-all;text-decoration:none}
 .text-src .src-link:hover{text-decoration:underline}
+.deliveries.three{grid-template-columns:1.4fr 1fr 1fr}
+.why .ceo-quote{margin-top:0}
+@media (max-width:520px){.deliveries.three{grid-template-columns:1fr}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script>document.write('<link rel="stylesheet" href="e3d.css?v=' + Date.now() + '">');</script>
@@ -1740,7 +1743,7 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
   <section class="panel" id="panel-reiter6">
     <div class="company">
       <div class="co-head">
-        <span class="eyebrow">Kennzahlen</span>
+        <span class="eyebrow">GE Aerospace / Finanzanalyse 2023–2025</span>
         <h2>Finanzanalyse <em>2023–2025</em></h2>
         <div class="co-chips" data-subnav>
           <button class="chip on" data-sub="entwicklung">Entwicklung</button>
@@ -1751,39 +1754,43 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
 
       <!-- 01 Entwicklung -->
       <div class="co-sub show" id="sub-entwicklung">
-        <h3 class="fin-title anim">Umsatz wächst – Gewinn schwankt</h3>
+        <h3 class="fin-title anim">Umsatz und operatives Ergebnis wachsen – Jahresüberschuss schwankt</h3>
         <div class="years">
           <div class="year-card anim d1">
             <div class="yc-year">2023</div>
             <div class="yc-row"><span>Umsatz</span><b>35,35 Mrd. $</b></div>
+            <div class="yc-row"><span>Bereinigtes operatives Ergebnis</span><b>5,56 Mrd. $</b></div>
             <div class="yc-row"><span>Jahresüberschuss</span><b>9,45 Mrd. $</b></div>
             <div class="yc-margin"><span>Nettomarge</span><b>26,7 %</b><div class="mbar"><i style="width:26.7%"></i></div></div>
-            <div class="yc-staff">Mitarbeitende: n. v.</div>
+            <div class="yc-staff">Mitarbeitende: ca. 52.000</div>
           </div>
           <div class="year-card anim d2">
             <div class="yc-year">2024</div>
             <div class="yc-row"><span>Umsatz</span><b>38,70 Mrd. $</b></div>
+            <div class="yc-row"><span>Bereinigtes operatives Ergebnis</span><b>7,25 Mrd. $</b></div>
             <div class="yc-row"><span>Jahresüberschuss</span><b>6,57 Mrd. $</b></div>
-            <div class="yc-margin"><span>Nettomarge</span><b>17,0 %</b><div class="mbar"><i style="width:17%"></i></div></div>
+            <div class="yc-margin"><span>Nettomarge</span><b>17,0 %</b><div class="mbar"><i style="width:17.0%"></i></div></div>
             <div class="yc-staff">Mitarbeitende: ca. 53.000</div>
           </div>
           <div class="year-card hi anim d3">
             <div class="yc-year">2025</div>
             <div class="yc-row"><span>Umsatz</span><b>45,86 Mrd. $</b></div>
+            <div class="yc-row"><span>Bereinigtes operatives Ergebnis</span><b>9,06 Mrd. $</b></div>
             <div class="yc-row"><span>Jahresüberschuss</span><b>8,70 Mrd. $</b></div>
-            <div class="yc-margin"><span>Nettomarge</span><b>19,0 %</b><div class="mbar"><i style="width:19%"></i></div></div>
+            <div class="yc-margin"><span>Nettomarge</span><b>19,0 %</b><div class="mbar"><i style="width:19.0%"></i></div></div>
             <div class="yc-staff">Mitarbeitende: ca. 57.000</div>
           </div>
           <div class="year-card stock anim d4">
-            <div class="yc-label">Aktienkurs (Jahresende)</div>
-            <div class="stock-row"><span>2024</span><b>$166,79</b></div>
-            <div class="stock-row"><span>2025</span><b>$308,03</b></div>
-            <div class="stock-up">+84,7 %</div>
-            <div class="yc-staff">2023: noch General Electric (vor Abspaltung)<br>Schlusskurse, unbereinigt · Yahoo Finance, 31.12.2024/2025</div>
+            <div class="yc-label">Aktienkurs · bereinigt (USD)</div>
+            <div class="stock-row"><span>2023</span><b>$100,20</b></div>
+            <div class="stock-row"><span>2024</span><b>$165,15</b></div>
+            <div class="stock-row"><span>2025</span><b>$306,73</b></div>
+            <div class="stock-up">+206,1 %</div>
+            <div class="yc-staff">2023 → 2025 (eigene Berechnung)<br>Rückwirkend bereinigte Dezember-Schlusskurse · Digrin</div>
           </div>
         </div>
-        <p class="fin-note anim d5">Nettomarge = Jahresüberschuss / Umsatz × 100. Mitarbeitende: Jahresende, gerundet.</p>
-        <p class="fin-src anim d5">Quelle: GE Aerospace 10-K 2025, S. 5, 8–10, 36; Aktienkurs: Yahoo Finance</p>
+        <p class="fin-note anim d5">Abspaltungen: GE HealthCare (Januar 2023), GE Vernova (April 2024). Historische Finanzzahlen rückwirkend angepasst; Jahresüberschuss enthält Sondereffekte. Aktienkurse: rückwirkend bereinigte Dezember-Schlusskurse. Mitarbeitende gerundet; für 2023 kein ausdrücklicher Jahresendstichtag. Nettomarge = Jahresüberschuss / Umsatz.</p>
+        <p class="fin-src anim d5">Quelle: GE Aerospace 10-K 2025, S. 5, 8–10, 36; Full Year 2024/2025 Results; Sustainability Databook 2024, S. 4; Digrin</p>
       </div>
 
       <!-- 02 Umsatz -->
@@ -1791,7 +1798,7 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
         <h3 class="fin-title anim">Warum stieg der Umsatz?</h3>
         <div class="fin-grid">
           <div class="chart-card anim d1">
-            <div class="yc-label">Umsatz in Mrd. $</div>
+            <div class="yc-label">Umsatz in Mrd. $ · +29,7 % seit 2023</div>
             <div class="vbars">
               <div class="vbar"><b>35,35</b><i style="--h:.771"></i><span>2023</span></div>
               <div class="vbar"><b>38,70</b><i style="--h:.844"></i><span>2024</span></div>
@@ -1799,23 +1806,24 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
             </div>
           </div>
           <div class="drivers">
-            <div class="yc-label anim d1">Treiber</div>
-            <div class="driver anim d2"><span class="dn">1</span>Mehr Wartung und Ersatzteile</div>
-            <div class="driver anim d2"><span class="dn">2</span>Höhere Triebwerksauslieferungen</div>
-            <div class="driver anim d3"><span class="dn">3</span>Preis- und Volumeneffekte</div>
-            <div class="deliveries anim d4">
-              <div><b>2.386</b><span>kommerzielle Triebwerke ausgeliefert 2025</span></div>
+            <div class="yc-label anim d1">Wachstumstreiber</div>
+            <div class="driver anim d2"><span class="dn">1</span>Mehr Wartungsleistungen und Ersatzteilverkäufe</div>
+            <div class="driver anim d2"><span class="dn">2</span>Deutlich mehr kommerzielle Triebwerke ausgeliefert im Jahr 2025 (+24,9 % gegenüber 2024)</div>
+            <div class="driver anim d3"><span class="dn">3</span>Gestiegene Verkaufspreise</div>
+            <div class="deliveries three anim d4">
+              <div><b>2.386</b><span>kommerzielle Triebwerksauslieferungen 2025</span></div>
               <div class="prev"><b>1.911</b><span>im Jahr 2024</span></div>
+              <div class="prev"><b>2.075</b><span>im Jahr 2023</span></div>
             </div>
-            <div class="ceo-quote anim d5">Geopolitische Konflikte: steigende Verteidigungsausgaben stützen die Nachfrage nach Militärtriebwerken.</div>
+            <div class="ceo-quote anim d5">Steigende Verteidigungsausgaben können zusätzlich die Nachfrage nach Militärtriebwerken stützen.</div>
           </div>
         </div>
-        <p class="fin-src anim d5">Quelle: GE Aerospace Form 10-K 2025, S. 8–10, 36; FY2025 Earnings Release (22.01.2026)</p>
+        <p class="fin-src anim d5">Quelle: GE Aerospace Form 10-K 2025, S. 8–10, 20, 36; Full Year 2025 Results (2026)</p>
       </div>
 
       <!-- 03 Ergebnis -->
       <div class="co-sub" id="sub-ergebnis" hidden>
-        <h3 class="fin-title anim">Warum sank der Gewinn 2024 – und stieg 2025?</h3>
+        <h3 class="fin-title anim">Warum sank der Jahresüberschuss 2024 und stieg 2025?</h3>
         <div class="fin-grid">
           <div class="chart-card anim d1">
             <div class="yc-label">Jahresüberschuss in Mrd. $</div>
@@ -1828,26 +1836,25 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
           <div class="why">
             <div class="why-card down anim d2">
               <div class="why-head"><span>2024</span><b>−30,5 %</b></div>
-              <p>Der Umsatz stieg, aber der Jahresüberschuss fiel.</p>
               <ul>
-                <li>Weniger sonstige Erträge als 2023</li>
-                <li>2023 durch Beteiligungs- und Bewertungseffekte begünstigt</li>
-                <li>Zusätzlich belastende Sonderposten</li>
+                <li>2023 profitierte GE von hohen Beteiligungsgewinnen, vor allem aus GE HealthCare und AerCap. 2024 fielen diese Erträge deutlich geringer aus.</li>
+                <li>Zusätzliche Belastungen durch Restrukturierung und Firmenwertabschreibung.</li>
+                <li>Trotzdem stieg das bereinigte operative Ergebnis um rund 30 %: insbesondere durch mehr Ersatzteilgeschäft und höhere Preise.</li>
               </ul>
             </div>
             <div class="why-card up anim d3">
               <div class="why-head"><span>2025</span><b>+32,5 %</b></div>
-              <p>Die operative Entwicklung verbesserte sich deutlich.</p>
               <ul>
-                <li>Mehr Ersatzteile und Wartungsleistungen</li>
-                <li>Höhere Preise und Volumina</li>
-                <li>Bereinigter Operating Profit: 7,25 → 9,06 Mrd. $</li>
+                <li>Mehr Ersatzteilverkäufe und Wartungsleistungen.</li>
+                <li>Höhere Verkaufspreise und Absatzmengen.</li>
+                <li>Bereinigtes operatives Ergebnis steigt um rund 25 % auf 9,06 Mrd. $.</li>
               </ul>
             </div>
+            <div class="ceo-quote anim d4">Bereinigtes operatives Ergebnis: 5,56 → 7,25 → 9,06 Mrd. $. Das Kerngeschäft verbessert sich kontinuierlich.</div>
           </div>
         </div>
-        <p class="fin-note anim d4">Einordnung: „Bereinigter Operating Profit“ ist eine Non-GAAP-Kennzahl und nicht identisch mit unbereinigtem EBIT.</p>
-        <p class="fin-src anim d4">Quelle: GE Aerospace Form 10-K 2025, S. 8–10, 36; FY2025 Earnings Release (22.01.2026)</p>
+        <p class="fin-note anim d4">Bereinigtes operatives Ergebnis (Operating Profit) ist eine vom Unternehmen definierte Non-GAAP-Kennzahl, kein unbereinigtes EBIT. Prozentwerte gerundet.</p>
+        <p class="fin-src anim d4">Quelle: GE Aerospace Form 10-K 2025, S. 8–10, 36, 66; Form 10-K 2024, S. 11–12, 48–49; Full Year 2024/2025 Results</p>
       </div>
     </div>
   </section>
@@ -2270,22 +2277,37 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
         <div class="src-list">
           <div class="src-row">
             <div class="src-thumb icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
-            <div class="src-info"><b>GE Aerospace (2026): Annual Report 2025 / Form 10-K</b><span>S. 5, 8–10, 36: Beschäftigte, Umsatz, Jahresüberschuss, sonstige Erträge, Segmente · Unterthemen 01, 02, 03</span>
+            <div class="src-info"><b>GE Aerospace (2026): Annual Report 2025 / Form 10-K</b><span>S. 5, 8–10, 20, 36, 66: Mitarbeitende, Umsatz, Jahresüberschuss, operatives Ergebnis, Auslieferungen, Wachstumstreiber und Beteiligungserträge.</span>
             <a href="https://www.geaerospace.com/sites/default/files/geaerospace_10k_01292026.pdf" target="_blank" rel="noopener">https://www.geaerospace.com/sites/default/files/geaerospace_10k_01292026.pdf</a></div>
           </div>
           <div class="src-row">
+            <div class="src-thumb icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
+            <div class="src-info"><b>GE (2025): Annual Report 2024 / Form 10-K</b><span>S. 11–12: Gewinnentwicklung und Sonderposten; Note 2, S. 48–49: aufgegebene Geschäftsbereiche.</span>
+            <a href="https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm</a></div>
+          </div>
+          <div class="src-row">
             <div class="src-thumb icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
-            <div class="src-info"><b>GE Aerospace (2026): Fourth Quarter and Full Year 2025 Results</b><span>22.01.2026: bereinigtes operatives Ergebnis, Triebwerksauslieferungen, Wachstumstreiber · Unterthemen 02, 03</span>
-            <a href="https://files.gecompany.com/geaerospacecom/investors/geaerospace_webcast_pressrelease_01222026.pdf" target="_blank" rel="noopener">https://files.gecompany.com/geaerospacecom/investors/geaerospace_webcast_pressrelease_01222026.pdf</a></div>
+            <div class="src-info"><b>GE Aerospace (2025): Full Year 2024 Results</b><span>Bereinigtes operatives Ergebnis 2023 und 2024.</span>
+            <a href="https://www.sec.gov/Archives/edgar/data/40545/000004054525000009/ge4q2024earningsrelease.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/40545/000004054525000009/ge4q2024earningsrelease.htm</a></div>
+          </div>
+          <div class="src-row">
+            <div class="src-thumb icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+            <div class="src-info"><b>GE Aerospace (2026): Full Year 2025 Results</b><span>Bereinigtes operatives Ergebnis 2025, Auslieferungen und Wachstumstreiber.</span>
+            <a href="https://www.sec.gov/Archives/edgar/data/40545/000004054526000005/ge4q2025earningsrelease.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/40545/000004054526000005/ge4q2025earningsrelease.htm</a></div>
+          </div>
+          <div class="src-row">
+            <div class="src-thumb icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
+            <div class="src-info"><b>GE Aerospace: Sustainability Report 2024</b><span>Supplementary Materials &amp; Sustainability Databook, S. 4: 52.000 Mitarbeitende ausdrücklich für 2023 (Stichtag nicht ausdrücklich genannt).</span>
+            <a href="https://www.geaerospace.com/sites/default/files/2024-supplementary-materials-sustainability-databook.pdf#page=4" target="_blank" rel="noopener">https://www.geaerospace.com/sites/default/files/2024-supplementary-materials-sustainability-databook.pdf#page=4</a></div>
           </div>
           <div class="src-row">
             <div class="src-thumb icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
-            <div class="src-info"><b>Yahoo Finance (o. J.): GE Aerospace (GE) – Historical Data</b><span>Schlusskurse 31.12.2024 und 31.12.2025 (unbereinigt) · Unterthema 01</span>
-            <a href="https://finance.yahoo.com/quote/GE/history/" target="_blank" rel="noopener">https://finance.yahoo.com/quote/GE/history/</a></div>
+            <div class="src-info"><b>Digrin – GE historical prices</b><span>Bereinigte Jahresschlusskurse 2023–2025; Spalte Adjusted price, Dezember 2023–2025; geprüft am 29.11.2026.</span>
+            <a href="https://www.digrin.com/stocks/detail/GE/price" target="_blank" rel="noopener">https://www.digrin.com/stocks/detail/GE/price</a></div>
           </div>
           <div class="src-row">
             <div class="src-thumb icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h2M14 11h2M8 15h2M14 15h2M8 19h2M14 19h2"/></svg></div>
-            <div class="src-info"><b>Eigene Berechnungen auf Basis der genannten Quellen</b><span>Nettomarge = Jahresüberschuss / Umsatz × 100 · Veränderung in % = (neuer Wert / alter Wert − 1) × 100; gerundete Darstellung</span></div>
+            <div class="src-info"><b>Eigene Berechnungen auf Basis der genannten Quellen</b><span>Nettomarge = Jahresüberschuss / Umsatz · Veränderung in % = (neuer Wert / alter Wert − 1) × 100; gerundete Darstellung</span></div>
           </div>
         </div>
       </div>
