@@ -1269,6 +1269,9 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
 .text-src .src-link:hover{text-decoration:underline}
 .deliveries.three{grid-template-columns:1.4fr 1fr 1fr}
 .why .ceo-quote{margin-top:0}
+.fin-charts{display:flex;flex-direction:column;gap:14px}
+.fin-charts .vbars{height:220px}
+.chart-card.op .vbar em{color:#4fd08b;background:rgba(79,208,139,.12)}
 @media (max-width:520px){.deliveries.three{grid-template-columns:1fr}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
@@ -1825,6 +1828,7 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
       <div class="co-sub" id="sub-ergebnis" hidden>
         <h3 class="fin-title anim">Warum sank der Jahresüberschuss 2024 und stieg 2025?</h3>
         <div class="fin-grid">
+          <div class="fin-charts">
           <div class="chart-card anim d1">
             <div class="yc-label">Jahresüberschuss in Mrd. $</div>
             <div class="vbars">
@@ -1832,6 +1836,15 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
               <div class="vbar down"><b>6,57</b><i style="--h:.695"></i><span>2024</span><em>−30,5 %</em></div>
               <div class="vbar hi"><b>8,70</b><i style="--h:.921"></i><span>2025</span><em>+32,5 %</em></div>
             </div>
+          </div>
+          <div class="chart-card op anim d2">
+            <div class="yc-label">Bereinigtes operatives Ergebnis in Mrd. $</div>
+            <div class="vbars">
+              <div class="vbar"><b>5,56</b><i style="--h:.614"></i><span>2023</span></div>
+              <div class="vbar"><b>7,25</b><i style="--h:.800"></i><span>2024</span><em>rund +30 %</em></div>
+              <div class="vbar hi"><b>9,06</b><i style="--h:1"></i><span>2025</span><em>rund +25 %</em></div>
+            </div>
+          </div>
           </div>
           <div class="why">
             <div class="why-card down anim d2">
