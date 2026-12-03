@@ -1273,6 +1273,10 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
 .fin-charts .vbars{height:220px}
 .chart-card.op .vbar em{color:#4fd08b;background:rgba(79,208,139,.12)}
 @media (max-width:520px){.deliveries.three{grid-template-columns:1fr}}
+.authors{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.authors li{padding:16px 18px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.authors b{font-size:16px;font-weight:600;color:var(--ink)}
+.authors span{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.04em;color:var(--ink-3)}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script>document.write('<link rel="stylesheet" href="e3d.css?v=' + Date.now() + '">');</script>
@@ -2018,6 +2022,7 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
         <a class="chip" href="#q-marketing">04 Marketing-Mix</a>
         <a class="chip" href="#q-kennzahlen">05 Kennzahlen</a>
         <a class="chip" href="#q-fazit">06 Fazit</a>
+        <a class="chip" href="#q-autoren">Autoren</a>
       </div>
 
       <!-- Allgemein -->
@@ -2336,6 +2341,18 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
             <a href="https://www.geaerospace.com/sites/default/files/geaerospace_10k_01292026.pdf" target="_blank" rel="noopener">https://www.geaerospace.com/sites/default/files/geaerospace_10k_01292026.pdf</a></div>
           </div>
         </div>
+      </div>
+
+      <!-- Autoren -->
+      <div class="src-group" id="q-autoren">
+        <div class="src-group-head"><span class="g-num">✎</span><h3>Autoren</h3></div>
+        <ul class="authors">
+          <li><b>Julian Clemens Viggen</b><span>Matrikelnr. 11657628</span></li>
+          <li><b>Nikas Meyer</b><span>Matrikelnr. 11661744</span></li>
+          <li><b>Tim Knieling</b><span>Matrikelnr. 11152564</span></li>
+          <li><b>Nils Vietor</b><span>Matrikelnr. 11659932</span></li>
+          <li><b>Jan Glittenberg</b><span>Matrikelnr. 1161728</span></li>
+        </ul>
       </div>
 
     </div>
