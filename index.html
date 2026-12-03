@@ -1267,6 +1267,11 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
 @media (max-width:860px){.mm-grid{grid-template-columns:1fr}}
 .text-src .src-link{display:block;margin-top:3px;font-size:13px;color:var(--accent);word-break:break-all;text-decoration:none}
 .text-src .src-link:hover{text-decoration:underline}
+.source .zr-src{display:inline-flex;align-items:center;gap:5px;margin:4px 4px 0 2px;padding:3px 9px;border-radius:999px;border:1px solid var(--line-2);background:var(--line);color:var(--ink-2);font:inherit;font-size:11px;font-weight:600;cursor:pointer;transition:all .15s}
+.source .zr-src span{font-size:10px;opacity:.7}
+.source .zr-src:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.text-src li{transition:background .3s,box-shadow .3s;border-radius:6px}
+.text-src li.flash{background:var(--accent-soft);box-shadow:0 0 0 3px var(--accent-soft)}
 .deliveries.three{grid-template-columns:1.4fr 1fr 1fr}
 .why .ceo-quote{margin-top:0}
 .fin-charts{display:flex;flex-direction:column;gap:14px}
@@ -2135,15 +2140,15 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
 
       <h4>Textquellen</h4>
       <ul class="text-src">
-        <li>Encyclopaedia Britannica: Stationen 1878, 1880, 1883<a class="src-link" href="https://www.britannica.com/money/General-Electric" target="_blank" rel="noopener">https://www.britannica.com/money/General-Electric</a><a class="src-link" href="https://www.britannica.com/biography/Elihu-Thomson" target="_blank" rel="noopener">https://www.britannica.com/biography/Elihu-Thomson</a><a class="src-link" href="https://www.britannica.com/biography/Edwin-James-Houston" target="_blank" rel="noopener">https://www.britannica.com/biography/Edwin-James-Houston</a></li>
-        <li>Encyclopedia.com: Station 1883<a class="src-link" href="https://www.encyclopedia.com/social-sciences-and-law/economics-business-and-labor/businesses-and-occupations/general-electric-company" target="_blank" rel="noopener">https://www.encyclopedia.com/social-sciences-and-law/economics-business-and-labor/businesses-and-occupations/general-electric-company</a></li>
-        <li>GE Reports (2015): A Shared Vision – GE and Alstom Continue a Common Vision: Station 1892<a class="src-link" href="https://www.ge.com/news/reports/09-11-2015a-shared-vision-ge-and-alstom-continue-a-common-vision" target="_blank" rel="noopener">https://www.ge.com/news/reports/09-11-2015a-shared-vision-ge-and-alstom-continue-a-common-vision</a></li>
-        <li>GE Reports (2022): A Step Into the Future – GE Turns 130, But Its Engineers Aren't Looking Back: Station 1892<a class="src-link" href="https://www.ge.com/news/reports/a-step-into-the-future-ge-turns-130-but-its-engineers-arent-looking-back" target="_blank" rel="noopener">https://www.ge.com/news/reports/a-step-into-the-future-ge-turns-130-but-its-engineers-arent-looking-back</a></li>
-        <li>GE Reports (ge.com): Stationen 1917, 1918<a class="src-link" href="https://www.ge.com/news/reports/supercharged-ges-aviation-business-rose-ashes-world-war/" target="_blank" rel="noopener">https://www.ge.com/news/reports/supercharged-ges-aviation-business-rose-ashes-world-war/</a></li>
-        <li>University of Pennsylvania Libraries: Elihu Thomson Scrapbook, Finding Aid (Lehrer an der Central High School; American Electric Company, New Britain): Stationen 1880, 1883<a class="src-link" href="https://findingaids.library.upenn.edu/records/SMREP_FI.30" target="_blank" rel="noopener">https://findingaids.library.upenn.edu/records/SMREP_FI.30</a></li>
-        <li>IEEE ETHW (Engineering and Technology History Wiki): Station 1892<a class="src-link" href="https://ethw.org/General_Electric_(GE)" target="_blank" rel="noopener">https://ethw.org/General_Electric_(GE)</a></li>
-        <li>GE Aerospace: Stationen 1917, 1918, 1942, 1949, 1974<a class="src-link" href="https://www.geaerospace.com/company/about-us/history" target="_blank" rel="noopener">https://www.geaerospace.com/company/about-us/history</a></li>
-        <li>GE Aerospace Pressemitteilung: Station 2024<a class="src-link" href="https://www.geaerospace.com/news/press-releases/ge-aerospace-launches-independent-investment-grade-public-company-following" target="_blank" rel="noopener">https://www.geaerospace.com/news/press-releases/ge-aerospace-launches-independent-investment-grade-public-company-following</a></li>
+        <li id="zr-britannica">Encyclopaedia Britannica: Stationen 1878, 1880, 1883<a class="src-link" href="https://www.britannica.com/money/General-Electric" target="_blank" rel="noopener">https://www.britannica.com/money/General-Electric</a><a class="src-link" href="https://www.britannica.com/biography/Elihu-Thomson" target="_blank" rel="noopener">https://www.britannica.com/biography/Elihu-Thomson</a><a class="src-link" href="https://www.britannica.com/biography/Edwin-James-Houston" target="_blank" rel="noopener">https://www.britannica.com/biography/Edwin-James-Houston</a></li>
+        <li id="zr-encyc">Encyclopedia.com: Station 1883<a class="src-link" href="https://www.encyclopedia.com/social-sciences-and-law/economics-business-and-labor/businesses-and-occupations/general-electric-company" target="_blank" rel="noopener">https://www.encyclopedia.com/social-sciences-and-law/economics-business-and-labor/businesses-and-occupations/general-electric-company</a></li>
+        <li id="zr-ger15">GE Reports (2015): A Shared Vision – GE and Alstom Continue a Common Vision: Station 1892<a class="src-link" href="https://www.ge.com/news/reports/09-11-2015a-shared-vision-ge-and-alstom-continue-a-common-vision" target="_blank" rel="noopener">https://www.ge.com/news/reports/09-11-2015a-shared-vision-ge-and-alstom-continue-a-common-vision</a></li>
+        <li id="zr-ger22">GE Reports (2022): A Step Into the Future – GE Turns 130, But Its Engineers Aren't Looking Back: Station 1892<a class="src-link" href="https://www.ge.com/news/reports/a-step-into-the-future-ge-turns-130-but-its-engineers-arent-looking-back" target="_blank" rel="noopener">https://www.ge.com/news/reports/a-step-into-the-future-ge-turns-130-but-its-engineers-arent-looking-back</a></li>
+        <li id="zr-gerep">GE Reports (ge.com): Stationen 1917, 1918<a class="src-link" href="https://www.ge.com/news/reports/supercharged-ges-aviation-business-rose-ashes-world-war/" target="_blank" rel="noopener">https://www.ge.com/news/reports/supercharged-ges-aviation-business-rose-ashes-world-war/</a></li>
+        <li id="zr-upenn">University of Pennsylvania Libraries: Elihu Thomson Scrapbook, Finding Aid (Lehrer an der Central High School; American Electric Company, New Britain): Stationen 1880, 1883<a class="src-link" href="https://findingaids.library.upenn.edu/records/SMREP_FI.30" target="_blank" rel="noopener">https://findingaids.library.upenn.edu/records/SMREP_FI.30</a></li>
+        <li id="zr-ethw">IEEE ETHW (Engineering and Technology History Wiki): Station 1892<a class="src-link" href="https://ethw.org/General_Electric_(GE)" target="_blank" rel="noopener">https://ethw.org/General_Electric_(GE)</a></li>
+        <li id="zr-geae">GE Aerospace: Stationen 1917, 1918, 1942, 1949, 1974<a class="src-link" href="https://www.geaerospace.com/company/about-us/history" target="_blank" rel="noopener">https://www.geaerospace.com/company/about-us/history</a></li>
+        <li id="zr-press">GE Aerospace Pressemitteilung: Station 2024<a class="src-link" href="https://www.geaerospace.com/news/press-releases/ge-aerospace-launches-independent-investment-grade-public-company-following" target="_blank" rel="noopener">https://www.geaerospace.com/news/press-releases/ge-aerospace-launches-independent-investment-grade-public-company-following</a></li>
       </ul>
       </div>
 
@@ -2492,7 +2497,7 @@ function renderStop(i){
       <h2 class="title anim d2">${s.title}</h2>
       <div class="subtitle anim d2">${s.subtitle}</div>
       <ul class="bullets anim d3">${s.bullets.map(b=>`<li>${b}</li>`).join('')}</ul>
-      <div class="source anim d4">Quelle: ${s.source}</div>
+      <div class="source anim d4">Quelle: ${zrSrc(s.source)}</div>
     </div>
     <div class="visual anim d2">
       <div class="visual-ring"></div><div class="visual-ring r2"></div><div class="visual-ring r3"></div>
@@ -2766,6 +2771,29 @@ document.querySelectorAll('.panel:not(#panel-start):not(#panel-zeitreise)').forE
   p.prepend(bar);
 });
 $('#panel-start').classList.add('show');
+
+/* Zeitreise: Quellen-Buttons → springt zur Textquelle im Reiter Quellen */
+const ZR_SRC = {
+  'Encyclopaedia Britannica':['zr-britannica'], 'Encyclopedia.com':['zr-encyc'],
+  'UPenn Libraries':['zr-upenn'], 'IEEE ETHW':['zr-ethw'],
+  'GE Reports (2015, 2022)':['zr-ger15','zr-ger22'], 'GE Reports':['zr-gerep'],
+  'GE Aerospace':['zr-geae'], 'GE Aerospace Pressemitteilung':['zr-press']
+};
+function zrSrc(str){
+  return str.split(';').map(t=>t.trim()).map(t=>ZR_SRC[t]
+    ? `<button type="button" class="zr-src" data-ids="${ZR_SRC[t].join(' ')}" title="Zur Quelle springen">${t}<span>↗</span></button>`
+    : t).join(' ');
+}
+document.addEventListener('click', e=>{
+  const b = e.target.closest('.zr-src'); if(!b) return;
+  const rows = b.dataset.ids.split(' ').map(id=>document.getElementById(id)).filter(Boolean);
+  if(!rows.length) return;
+  showTab('quellen');
+  setTimeout(()=>{
+    rows[0].scrollIntoView({block:'center', behavior:'smooth'});
+    rows.forEach(r=>{ r.classList.add('flash'); setTimeout(()=>r.classList.remove('flash'), 1800); });
+  }, 60);
+});
 
 /* Quellennummern [n] → springt zum Eintrag im Quellen-Reiter */
 document.querySelectorAll('.cite').forEach(c=>{
