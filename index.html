@@ -1286,6 +1286,17 @@ canvas.sky3d{position:absolute;left:0;top:0;pointer-events:none;z-index:0}
 .authors b{font-size:16px;font-weight:600;color:var(--ink)}
 .authors span{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.04em;color:var(--ink-3)}
 .q-name .q-act{display:block;margin-top:3px;font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:none;color:var(--ink-3)}
+body{height:auto;min-height:100%}
+#panel-quellen .src-toc{position:sticky;top:68px;z-index:40;margin-left:-28px;margin-right:-28px;padding:12px 28px;
+  background:rgba(0,0,0,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+#panel-quellen .src-toc.stuck{border-bottom-color:var(--line)}
+#panel-quellen .src-group{scroll-margin-top:150px}
+@media (max-width:760px){
+  #panel-quellen .src-toc{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding:10px 16px}
+  #panel-quellen .src-toc::-webkit-scrollbar{display:none}
+  #panel-quellen .src-toc .chip{flex:0 0 auto}
+  #panel-quellen .src-group{scroll-margin-top:130px}
+}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script>document.write('<link rel="stylesheet" href="e3d.css?v=' + Date.now() + '">');</script>
@@ -2796,6 +2807,32 @@ document.addEventListener('click', e=>{
     rows.forEach(r=>{ r.classList.add('flash'); setTimeout(()=>r.classList.remove('flash'), 1800); });
   }, 60);
 });
+
+/* Quellen: mitlaufende Leiste, aktiver Abschnitt wird markiert */
+(()=>{
+  const toc = document.querySelector('#panel-quellen .src-toc'); if(!toc) return;
+  const links = [...toc.querySelectorAll('a[href^="#q-"]')];
+  const groups = links.map(a=>document.getElementById(a.getAttribute('href').slice(1)));
+  let raf = 0;
+  const update = ()=>{
+    raf = 0;
+    if(!toc.offsetParent) return;
+    const top = toc.getBoundingClientRect().top;
+    toc.classList.toggle('stuck', top <= 69);
+    const line = top + toc.offsetHeight + 40;
+    let cur = -1;
+    groups.forEach((g,k)=>{ if(g && g.getBoundingClientRect().top <= line) cur = k; });
+    links.forEach((a,k)=>a.classList.toggle('on', k===cur));
+    const act = links[cur];
+    if(act && toc.scrollWidth > toc.clientWidth){
+      const l = act.offsetLeft - toc.clientWidth/2 + act.offsetWidth/2;
+      toc.scrollTo({left:l, behavior:'smooth'});
+    }
+  };
+  window.addEventListener('scroll', ()=>{ if(!raf) raf = requestAnimationFrame(update); }, {passive:true});
+  window.addEventListener('resize', update);
+  links.forEach(a=>a.addEventListener('click', ()=>setTimeout(update, 600)));
+})();
 
 /* Quellennummern [n] → springt zum Eintrag im Quellen-Reiter */
 document.querySelectorAll('.cite').forEach(c=>{
